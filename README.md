@@ -1,4 +1,3 @@
 # Brand-Map Guidelines
 
 ## Commits
-
